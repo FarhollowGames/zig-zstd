@@ -1,6 +1,6 @@
 # zig-zstd
 
-Ported from zstd 1.5.7 (`f8745da`), the compressor and the decompressor · Zig 0.17.0 · [status](STATUS.md)
+Ported from zstd 1.5.7 (`f8745da`), the compressor and the decompressor · Zig 0.17.1 · [status](STATUS.md)
 
 This port is not affiliated with or reviewed by the original authors. Its
 code was written with AI assistance for Farhollow Games, and is only machine
@@ -46,12 +46,12 @@ listed under [References](#references).
 ## Install
 
 ```sh
-zig fetch --save git+https://github.com/farhollowgames/zig-zstd#v0.2.1
+zig fetch --save git+https://github.com/farhollowgames/zig-zstd#v0.2.2
 ```
 
-This fetches release 0.2.1: 0.2.0, the first with the decompressor, with
+This fetches release 0.2.2: 0.2.0, the first with the decompressor, with
 the compressor review's fixes (`STATUS.md`). The package
-needs Zig 0.17.0.
+needs Zig 0.17.1.
 
 In `build.zig`:
 
